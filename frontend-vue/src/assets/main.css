@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1b2430;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.page {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.hero {
+  min-height: 280px;
+  display: grid;
+  align-items: center;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccd5e1;
+  border-radius: 10px;
+}
+
+.button {
+  display: inline-block;
+  background: #2f6fed;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid #e6ebf2;
+  border-radius: 12px;
+  overflow: hidden;
+  display: grid;
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 0.9rem;
+}
+
+.badge {
+  font-size: 0.8rem;
+  color: #2f6fed;
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.6rem 0;
+  color: #586579;
+}
+
+.detail {
+  display: grid;
+  gap: 1rem;
+}
+
+.detail-image {
+  width: 100%;
+  border-radius: 12px;
+  max-height: 360px;
+  object-fit: cover;
+}
+
+.review-block {
+  margin-top: 2rem;
+}
+
+.review-item {
+  border-top: 1px solid #e8edf5;
+  padding-top: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+.review-form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.muted {
+  color: #5a687c;
+}
+
+.error {
+  color: #b42318;
+}
+
+@media (min-width: 768px) {
+  .filters {
+    grid-template-columns: 1.5fr 1fr auto;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .detail {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
